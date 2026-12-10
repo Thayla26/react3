@@ -39,4 +39,3 @@ Usei a mesma ideia pra aumentar a quantidade: `{ ...item, quantidade: item.quant
 Resumindo do meu jeito: **no React a gente não altera o estado, a gente troca por uma versão nova**, sempre usando a função atualizadora (`setCarrinho`). E o spread operator é o jeito mais prático de fazer essa cópia.
 
 ---
-Feito com 💜 pela Manu
